@@ -485,7 +485,7 @@
       "id": "arancecannizzo",
       "name": "AranceCannizzo",
       "category": "Studi di fattibilità personali",
-      "summary": "studio preliminare per una rete di distribuzione di agrumi nell'area di Sassuolo. Matteo ha definito l'obiettivo commerciale e le informazioni da raccogliere dal fornitore; la documentazione iniziale, organizzata con assistenza AI il 1 dicembre 2026, raccoglie requisiti, fonti sui prezzi e attività da verificare. Stato: fattibilità in valutazione; vendite, accordi e risultati commerciali non documentati.",
+      "summary": "studio preliminare per una rete di distribuzione di agrumi nell'area di Sassuolo. Matteo ha definito l'obiettivo di partire dal passaparola e crescere verso una distribuzione organizzata, con famiglie, pasticcerie e trasformatori come clienti desiderati. La documentazione realizzata con assistenza AI comprende fonti sui prezzi, un business plan per fasi e un modello economico modificabile per una prova commerciale, con ipotesi distinte dai dati confermati. Stato al 1 dicembre 2026: fattibilità in valutazione; vendite, accordi e risultati commerciali non documentati.",
       "url": "https://github.com/matiz311/AranceCannizzo",
       "sourceUrl": "https://github.com/matiz311/HardSkill/blob/main/progetti/progetti-personali.md",
       "status": null
@@ -2919,11 +2919,11 @@
   "metadata": {
     "repository": "matiz311/HardSkill",
     "branch": "main",
-    "sourceRevision": "f6b247f87120f3b659f5854959cb482a3f701b9c",
-    "sourceCommittedAt": "2026-12-01T20:19:52+01:00",
-    "syncedAt": "2026-12-01T19:20:03.235Z",
+    "sourceRevision": "39bf5ea0dc56b811a7b97481b9f39988f3d4dc0a",
+    "sourceCommittedAt": "2026-12-01T21:12:47+01:00",
+    "syncedAt": "2026-12-01T20:12:57.730Z",
     "documentCount": 55,
-    "sourceUrl": "https://github.com/matiz311/HardSkill/commit/f6b247f87120f3b659f5854959cb482a3f701b9c",
+    "sourceUrl": "https://github.com/matiz311/HardSkill/commit/39bf5ea0dc56b811a7b97481b9f39988f3d4dc0a",
     "methodologyUrl": "https://github.com/matiz311/HardSkill/blob/main/fonti/revisione-chat-2026-10-29.md"
   },
   "presentation": {
