@@ -377,7 +377,7 @@
       "id": "winnat-ui",
       "name": "WinNAT-UI",
       "category": "Reti e sicurezza",
-      "summary": "progetto per gestire e analizzare informazioni relative a Windows NAT.",
+      "summary": "progetto per gestire e analizzare informazioni relative a Windows NAT. Matteo ha richiesto la verifica periodica delle vulnerabilità e la tracciabilità dei risultati nelle note di rilascio. Implementazione assistita da AI con analisi statica di Python e JavaScript e verifica degli advisory sulle dipendenze di build Windows. Modifica e verifiche CI.",
       "url": "https://github.com/matiz311/WinNAT-UI",
       "sourceUrl": "https://github.com/matiz311/HardSkill/blob/main/progetti/personali/strumenti-network-security.md",
       "status": "applicazione e distribuzione binaria documentate; il README segnala collaudi interattivi Windows ancora necessari. La numerazione della release non è ricopiata perché il README contiene indicazioni non allineate."
@@ -2919,11 +2919,11 @@
   "metadata": {
     "repository": "matiz311/HardSkill",
     "branch": "main",
-    "sourceRevision": "16fa6729274b6d71884f719bc254ea0aeaf0933c",
-    "sourceCommittedAt": "2026-12-01T22:09:54+01:00",
-    "syncedAt": "2026-12-01T21:10:05.622Z",
+    "sourceRevision": "671fa73546aa4775baddb8e8ba535b4870e4936a",
+    "sourceCommittedAt": "2026-12-02T23:38:59+01:00",
+    "syncedAt": "2026-12-02T22:39:09.119Z",
     "documentCount": 55,
-    "sourceUrl": "https://github.com/matiz311/HardSkill/commit/16fa6729274b6d71884f719bc254ea0aeaf0933c",
+    "sourceUrl": "https://github.com/matiz311/HardSkill/commit/671fa73546aa4775baddb8e8ba535b4870e4936a",
     "methodologyUrl": "https://github.com/matiz311/HardSkill/blob/main/fonti/revisione-chat-2026-10-29.md"
   },
   "presentation": {
