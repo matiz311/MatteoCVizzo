@@ -491,6 +491,15 @@
       "status": "CV dinamico pubblicato su GitHub Pages il 30 ottobre 2026, con realizzazione assistita da AI; build, controlli e navigazione verificati. HardSkill resta privata. Il collegamento tramite token è stato configurato e sono riusciti il trasferimento automatico nella repository pubblica e il successivo deployment Pages. La precedente pagina privata Sites resta conservata."
     },
     {
+      "id": "balilla",
+      "name": "Balilla",
+      "category": "Progetti software e creativi",
+      "summary": "progetto personale di piattaforma per il calcio balilla con rating Elo globale. Il 4 dicembre 2026 Matteo ha definito i requisiti di identità giocatore, doppia conferma crittografica delle partite, QR temporanei, separazione delle statistiche dal rating, condivisione di sola lettura e infrastruttura a costo iniziale zero. Ha richiesto l'inizializzazione separata di frontend e backend. Il bootstrap assistito da ChatGPT comprende documentazione architetturale, governance InitRepo, bozza del protocollo WebAuthn, contratto API preliminare e modulo Elo di riferimento con cinque test locali superati. Stato: progettazione e bootstrap in revisione (backend PR #1, frontend PR #1); applicazione, sicurezza end-to-end e infrastruttura non ancora operative.",
+      "url": null,
+      "sourceUrl": "https://github.com/matiz311/HardSkill/blob/main/progetti/progetti-personali.md",
+      "status": null
+    },
+    {
       "id": "arancecannizzo",
       "name": "AranceCannizzo",
       "category": "Studi di fattibilità personali",
@@ -2928,11 +2937,11 @@
   "metadata": {
     "repository": "matiz311/HardSkill",
     "branch": "main",
-    "sourceRevision": "7273c5e8d15fa50f63c870e67c554d08bd72ed4e",
-    "sourceCommittedAt": "2026-12-04T20:28:47+01:00",
-    "syncedAt": "2026-12-04T19:28:55.697Z",
+    "sourceRevision": "1642d6d2d1028162fdda18be3c52863ee62827ba",
+    "sourceCommittedAt": "2026-12-04T21:13:58+01:00",
+    "syncedAt": "2026-12-04T20:14:07.761Z",
     "documentCount": 55,
-    "sourceUrl": "https://github.com/matiz311/HardSkill/commit/7273c5e8d15fa50f63c870e67c554d08bd72ed4e",
+    "sourceUrl": "https://github.com/matiz311/HardSkill/commit/1642d6d2d1028162fdda18be3c52863ee62827ba",
     "methodologyUrl": "https://github.com/matiz311/HardSkill/blob/main/fonti/revisione-chat-2026-10-29.md"
   },
   "presentation": {
