@@ -449,7 +449,7 @@
       "id": "tool-inator",
       "name": "Tool-inator",
       "category": "Progetti software e creativi",
-      "summary": "collaborazione personale a una raccolta condivisa di utility web statiche. Il 4 dicembre 2026 Matteo ha definito i requisiti di inizializzazione basati su InitRepo, la separazione fra sviluppo di utenti/AI e autorità di merge del proprietario, e la preparazione delle release. Ha inoltre richiesto la risoluzione dei conflitti della proposta di release e regole generali indipendenti dai singoli strumenti. L'implementazione assistita da Codex comprende policy e documentazione, più strumenti Python per pacchetti riproducibili, note, metadati e checksum. La selezione degli strumenti e degli asset è ricavata automaticamente dal commit candidato; la CI verifica anche i file effettivamente distribuibili. Baseline integrata con PR #2; struttura delle release proposta nella PR #5, con 33 test del packaging superati e CI verificata sul candidato aggiornato. Stato: proposta di release tooling in revisione; nessuna versione pubblicata da questa attività.",
+      "summary": "collaborazione personale a una raccolta condivisa di utility web statiche. Il 4 dicembre 2026 Matteo ha definito i requisiti di inizializzazione basati su InitRepo, la separazione fra sviluppo di utenti/AI e autorità di merge del proprietario, e la preparazione delle release. Ha inoltre richiesto la risoluzione dei conflitti della proposta di release e regole generali indipendenti dai singoli strumenti. L'implementazione assistita da Codex comprende policy e documentazione, più strumenti Python per pacchetti riproducibili, note, metadati e checksum. La selezione degli strumenti e degli asset è ricavata automaticamente dal commit candidato; la CI verifica anche i file effettivamente distribuibili. Baseline integrata con PR #2; struttura delle release integrata con la PR #5, con 33 test del packaging superati e CI verificata sul candidato aggiornato. Ha poi definito la navigazione degli strumenti all'interno della homepage e la raccolta pubblica di richieste senza account GitHub. La proposta assistita da Codex comprende routing e conservazione degli input nella sessione, un modulo condiviso e un servizio Cloudflare predisposto con Turnstile, quote persistenti, idempotenza e una PR in bozza per richiesta con triage preliminare di priorità, fattibilità ed evidenze (PR #11). I 13 test del servizio con provider simulati sono superati; il collaudo browser è in corso. Stato: navigazione e ricezione proposte in revisione; servizio da configurare e distribuire, nessuna ricezione pubblica attiva e nessuna versione pubblicata da questa attività.",
       "url": "https://github.com/Dadevendra/tool-inator",
       "sourceUrl": "https://github.com/matiz311/HardSkill/blob/main/progetti/progetti-personali.md",
       "status": null
@@ -2928,11 +2928,11 @@
   "metadata": {
     "repository": "matiz311/HardSkill",
     "branch": "main",
-    "sourceRevision": "5bc5c0537165ee7023dc94b43594a04535690657",
-    "sourceCommittedAt": "2026-12-04T19:15:33+01:00",
-    "syncedAt": "2026-12-04T18:15:44.922Z",
+    "sourceRevision": "95c8556a274faaa1fd0cd0d91fced2ad13ef1959",
+    "sourceCommittedAt": "2026-12-04T19:56:11+01:00",
+    "syncedAt": "2026-12-04T18:56:20.980Z",
     "documentCount": 55,
-    "sourceUrl": "https://github.com/matiz311/HardSkill/commit/5bc5c0537165ee7023dc94b43594a04535690657",
+    "sourceUrl": "https://github.com/matiz311/HardSkill/commit/95c8556a274faaa1fd0cd0d91fced2ad13ef1959",
     "methodologyUrl": "https://github.com/matiz311/HardSkill/blob/main/fonti/revisione-chat-2026-10-29.md"
   },
   "presentation": {
